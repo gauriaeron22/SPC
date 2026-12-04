@@ -1,0 +1,33 @@
+#include <stdio.h>
+ 
+int main()
+{
+    char name[50];
+    int age;
+    float m1, m2, m3, total, percentage;
+ 
+    printf("Enter your name: ");
+    scanf(" %49[^\n]", name);          /* reads name with spaces */
+    printf("Enter your age: ");
+    scanf("%d", &age);
+    printf("Enter marks in subject 1: ");
+    scanf("%f", &m1);
+    printf("Enter marks in subject 2: ");
+    scanf("%f", &m2);
+    printf("Enter marks in subject 3: ");
+    scanf("%f", &m3);
+ 
+    total = m1 + m2 + m3;
+    percentage = total / 3;
+ 
+    printf("\n------ STUDENT DETAILS ------\n");
+    printf("%-15s: %s\n", "Name", name);
+    printf("%-15s: %d years\n", "Age", age);
+    printf("%-15s: %.2f\n", "Subject 1", m1);
+    printf("%-15s: %.2f\n", "Subject 2", m2);
+    printf("%-15s: %.2f\n", "Subject 3", m3);
+    printf("%-15s: %.2f\n", "Total", total);
+    printf("%-15s: %.2f%%\n", "Percentage", percentage);
+    return 0;
+}
+
